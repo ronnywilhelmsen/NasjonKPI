@@ -44,6 +44,11 @@ npm run dev
 
 4. Åpne [http://localhost:3001](http://localhost:3001) i nettleseren (eller port som vises i terminalen)
 
+5. Kjør tester:
+```bash
+npm test
+```
+
 ## Prosjektstruktur
 
 ```
@@ -69,6 +74,17 @@ NasjonKPI/
 ## API
 
 - `POST /api/predict` - Predikerer samlet score basert på KPI-verdier
+
+## Testing
+
+Prosjektet inkluderer enhetstester for:
+- API-endepunkter (`__tests__/api/`)
+- React-komponenter (`__tests__/components/`)
+
+Kjør tester med:
+```bash
+npm test
+```
 
 ## Lisens
 
