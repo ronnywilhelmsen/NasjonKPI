@@ -1,0 +1,48 @@
+{
+  "summary_version": "v1",
+  "domain_id": "nasjonkpi",
+  "producer": "NasjonKPI",
+  "source_repo_url": "https://github.com/ronnywilhelmsen/NasjonKPI",
+  "source_of_truth_owner": "NasjonKPI repository",
+  "summary_kind": "domain_owned_public_summary",
+  "classification": {
+    "public": true,
+    "private": false,
+    "sensitive": false,
+    "secret": false,
+    "redacted": true
+  },
+  "public_projection_allowed": true,
+  "source_memory_imported": false,
+  "real_source_data_included": false,
+  "sensitive_data_included": false,
+  "secret_exposure_allowed": false,
+  "write_capability": "none",
+  "runtime_calls_allowed": false,
+  "mcp_runtime_dependency": false,
+  "chrome_extension_runtime_dependency": false,
+  "excluded_resources": [
+    "real citizen data",
+    "private national data",
+    "non-synthetic national source data",
+    "secrets",
+    "runtime DBs",
+    "browser captures",
+    "write tools",
+    "MCP runtime dependency",
+    "Chrome Extension runtime dependency"
+  ],
+  "safe_summary": {
+    "project_identity": "NasjonKPI",
+    "public_kpi_catalog": [
+      "synthetic national KPI catalog boundary",
+      "public-safe dashboard readiness marker",
+      "Creator Gateway projection eligibility marker"
+    ],
+    "synthetic_public_status": "domain_public_summary_contract_published",
+    "validation_command": "python scripts/creator_gateway_nasjonkpi_public_summary.py",
+    "recommended_next_step": "Creator should validate this NasjonKPI-owned public summary by explicit artifact path before projecting public status."
+  },
+  "validation_command": "python scripts/creator_gateway_nasjonkpi_public_summary.py",
+  "recommended_next_step": "Creator should validate this NasjonKPI-owned public summary by explicit artifact path before projecting public status."
+}
